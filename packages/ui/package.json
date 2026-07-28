@@ -8,6 +8,8 @@
     "./lib/*": "./src/lib/*.ts",
     "./components/*": "./src/components/*.tsx",
     "./hooks/*": "./src/hooks/*.ts",
+    "./blocks/*": "./src/blocks/*",
+    "./blocks": "./src/blocks/index.ts",
     "./postcss.config": "./postcss.config.mjs"
   },
   "scripts": {

@@ -2,8 +2,9 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 
 import "../index.css";
-import Header from "@/components/header";
 import Providers from "@/components/providers";
+import { GlobalKeyboardNav } from "@/components/global-keyboard-nav";
+import { AICommandHandler } from "@/components/ai-command-handler";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -16,8 +17,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "hackathon-deepmind",
-  description: "hackathon-deepmind",
+  title: "Ikiraro Access",
+  description: "An embeddable sign language accessibility layer for web services.",
 };
 
 export default function RootLayout({
@@ -29,10 +30,9 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning>
       <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
         <Providers>
-          <div className="grid grid-rows-[auto_1fr] h-svh">
-            <Header />
-            {children}
-          </div>
+          {children}
+          <GlobalKeyboardNav />
+          <AICommandHandler />
         </Providers>
       </body>
     </html>

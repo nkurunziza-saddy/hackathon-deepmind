@@ -2,7 +2,7 @@ import * as React from "react"
 
 import { cn } from "@hackathon-deepmind/ui/lib/utils"
 import { Button } from "@hackathon-deepmind/ui/components/button"
-import { IconPlaceholder } from "@hackathon-deepmind/app/(create)/components/icon-placeholder"
+import { IconPlaceholder } from "@hackathon-deepmind/ui/components/icon-placeholder"
 
 function Pagination({ className, ...props }: React.ComponentProps<"nav">) {
   return (

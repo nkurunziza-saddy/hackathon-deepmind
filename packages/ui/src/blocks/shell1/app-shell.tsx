@@ -1,28 +1,23 @@
-import { cn } from "@/lib/utils";
-import { SidebarInset, SidebarProvider } from "@/components/ui/sidebar";
-import { AppHeader } from "@/components/app-header";
-import { AppSidebar } from "@/components/app-sidebar";
+import { SidebarProvider } from "@hackathon-deepmind/ui/components/sidebar";
+import { AppHeader } from "./app-header";
+import { AppSidebar } from "./app-sidebar";
 
 export function AppShell({ children }: { children: React.ReactNode }) {
   return (
     <SidebarProvider
-      className={cn(
-        "[--app-wrapper-max-width:80rem]",
-        "[--app-header-height:3rem]",
-      )}
+      style={
+        {
+          "--sidebar-width": "16rem",
+          "--sidebar-width-icon": "3rem",
+          "--app-header-height": "3.5rem",
+        } as React.CSSProperties
+      }
     >
       <AppSidebar />
-      <SidebarInset className="bg-muted dark:bg-background">
+      <div className="flex flex-1 flex-col overflow-x-hidden">
         <AppHeader />
-        <div
-          className={cn(
-            "flex flex-1 flex-col p-4 md:p-6",
-            "mx-auto w-full max-w-(--app-wrapper-max-width)",
-          )}
-        >
-          {children}
-        </div>
-      </SidebarInset>
+        <main className="flex-1 p-4 md:p-6">{children}</main>
+      </div>
     </SidebarProvider>
   );
 }

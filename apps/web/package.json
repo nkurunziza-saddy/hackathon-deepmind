@@ -8,17 +8,24 @@
     "start": "next start"
   },
   "dependencies": {
+    "@ai-sdk/google": "^4.0.24",
     "@hackathon-deepmind/env": "workspace:*",
     "@hackathon-deepmind/ui": "workspace:*",
+    "@ikiraro/sdk": "^0.4.3",
+    "@react-three/drei": "^10.7.7",
+    "@react-three/fiber": "^9.6.1",
     "@swc/helpers": "^0.5.23",
+    "ai": "^7.0.37",
     "babel-plugin-react-compiler": "^1.0.0",
     "dotenv": "catalog:",
+    "effect": "^3.22.0",
     "lucide-react": "catalog:",
     "next": "^16.2.0",
     "next-themes": "catalog:",
     "react": "catalog:",
     "react-dom": "catalog:",
     "sonner": "catalog:",
+    "three": "^0.185.1",
     "zod": "catalog:"
   },
   "devDependencies": {

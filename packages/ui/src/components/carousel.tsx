@@ -7,7 +7,7 @@ import useEmblaCarousel, {
 
 import { cn } from "@hackathon-deepmind/ui/lib/utils"
 import { Button } from "@hackathon-deepmind/ui/components/button"
-import { IconPlaceholder } from "@hackathon-deepmind/app/(create)/components/icon-placeholder"
+import { IconPlaceholder } from "@hackathon-deepmind/ui/components/icon-placeholder"
 
 type CarouselApi = UseEmblaCarouselType[1]
 type UseCarouselParameters = Parameters<typeof useEmblaCarousel>

@@ -20,7 +20,7 @@ import {
   DropdownMenuSubTrigger,
   DropdownMenuTrigger,
 } from "@hackathon-deepmind/ui/components/dropdown-menu"
-import { IconPlaceholder } from "@hackathon-deepmind/app/(create)/components/icon-placeholder"
+import { IconPlaceholder } from "@hackathon-deepmind/ui/components/icon-placeholder"
 
 function Menubar({ className, ...props }: MenubarPrimitive.Props) {
   return (

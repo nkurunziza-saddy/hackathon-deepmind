@@ -1,7 +1,7 @@
 import { Accordion as AccordionPrimitive } from "@base-ui/react/accordion"
 
 import { cn } from "@hackathon-deepmind/ui/lib/utils"
-import { IconPlaceholder } from "@hackathon-deepmind/app/(create)/components/icon-placeholder"
+import { IconPlaceholder } from "@hackathon-deepmind/ui/components/icon-placeholder"
 
 function Accordion({ className, ...props }: AccordionPrimitive.Root.Props) {
   return (

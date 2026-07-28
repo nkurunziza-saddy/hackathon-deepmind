@@ -5,7 +5,7 @@ import { Dialog as SheetPrimitive } from "@base-ui/react/dialog"
 
 import { cn } from "@hackathon-deepmind/ui/lib/utils"
 import { Button } from "@hackathon-deepmind/ui/components/button"
-import { IconPlaceholder } from "@hackathon-deepmind/app/(create)/components/icon-placeholder"
+import { IconPlaceholder } from "@hackathon-deepmind/ui/components/icon-placeholder"
 
 function Sheet({ ...props }: SheetPrimitive.Root.Props) {
   return <SheetPrimitive.Root data-slot="sheet" {...props} />

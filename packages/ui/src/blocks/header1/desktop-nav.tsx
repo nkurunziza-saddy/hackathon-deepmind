@@ -5,13 +5,13 @@ import {
   NavigationMenuLink,
   NavigationMenuList,
   NavigationMenuTrigger,
-} from "@/components/ui/navigation-menu";
+} from "@hackathon-deepmind/ui/components/navigation-menu";
 import {
   companyLinks,
   companyLinks2,
   productLinks,
-} from "@/components/nav-links";
-import { LinkItem } from "@/components/sheard";
+} from "./nav-links";
+import { LinkItem } from "./sheard";
 
 export function DesktopNav() {
   return (

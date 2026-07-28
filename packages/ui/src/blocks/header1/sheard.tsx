@@ -1,4 +1,4 @@
-import { cn } from "@/lib/utils";
+import { cn } from "@hackathon-deepmind/ui/lib/utils";
 import type React from "react";
 
 export type LinkItemType = {
@@ -24,7 +24,7 @@ export function LinkItem({
     >
       <div
         className={cn(
-          "flex aspect-square size-12 items-center justify-center rounded-md border bg-card text-sm shadow-sm",
+          "flex aspect-square size-12 items-center justify-center rounded-md border bg-card text-sm shadow-xs",
           "[&_svg:not([class*='size-'])]:size-5 [&_svg:not([class*='size-'])]:text-foreground",
         )}
       >

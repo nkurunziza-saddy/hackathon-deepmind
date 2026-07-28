@@ -1,85 +1,44 @@
-import { cn } from "@/lib/utils";
-import React from "react";
-import { Button } from "@/components/ui/button";
-import { Portal, PortalBackdrop } from "@/components/portal";
-import {
-  companyLinks,
-  companyLinks2,
-  productLinks,
-} from "@/components/nav-links";
-import { LinkItem } from "@/components/sheard";
-import { XIcon, MenuIcon } from "lucide-react";
+"use client";
+
+import { useState } from "react";
+import { Button } from "@hackathon-deepmind/ui/components/button";
+import { Portal, PortalBackdrop } from "@hackathon-deepmind/ui/components/portal";
+import { companyLinks, productLinks } from "./nav-links";
+import { LinkItem } from "./sheard";
+import { Menu, X } from "lucide-react";
 
 export function MobileNav() {
-  const [open, setOpen] = React.useState(false);
+  const [open, setOpen] = useState(false);
 
   return (
     <div className="md:hidden">
       <Button
-        aria-controls="mobile-menu"
-        aria-expanded={open}
-        aria-label="Toggle menu"
-        className="md:hidden"
-        onClick={() => setOpen(!open)}
         size="icon"
-        variant="outline"
+        variant="ghost"
+        onClick={() => setOpen(!open)}
+        aria-label="Toggle Menu"
       >
-        <div
-          className={cn(
-            "transition-all",
-            open ? "scale-100 opacity-100" : "scale-0 opacity-0",
-          )}
-        >
-          <XIcon />
-        </div>
-        <div
-          className={cn(
-            "absolute transition-all",
-            open ? "scale-0 opacity-0" : "scale-100 opacity-100",
-          )}
-        >
-          <MenuIcon />
-        </div>
+        {open ? <X className="size-5" /> : <Menu className="size-5" />}
       </Button>
+
       {open && (
         <Portal className="top-14">
-          <PortalBackdrop />
-          <div
-            className={cn(
-              "size-full overflow-y-auto p-4",
-              "data-[slot=open]:zoom-in-97 ease-out data-[slot=open]:animate-in",
-            )}
-            data-slot={open ? "open" : "closed"}
-          >
-            <div className="flex w-full flex-col gap-y-2">
-              <span className="text-sm">Product</span>
-              {productLinks.map((link) => (
-                <LinkItem
-                  className="rounded-lg p-2 active:bg-muted dark:active:bg-muted/50"
-                  key={`product-${link.label}`}
-                  {...link}
-                />
-              ))}
-              <span className="text-sm">Company</span>
-              {companyLinks.map((link) => (
-                <LinkItem
-                  className="rounded-lg p-2 active:bg-muted dark:active:bg-muted/50"
-                  key={`company-${link.label}`}
-                  {...link}
-                />
-              ))}
-              {companyLinks2.map((link) => (
-                <LinkItem
-                  className="rounded-lg p-2 active:bg-muted dark:active:bg-muted/50"
-                  key={`company-${link.label}`}
-                  {...link}
-                />
+          <PortalBackdrop onClick={() => setOpen(false)} />
+          <div className="relative z-50 flex flex-col gap-4 bg-background p-6 shadow-lg border-b max-h-[80vh] overflow-y-auto">
+            <div className="flex flex-col gap-2">
+              <span className="text-xs font-semibold text-muted-foreground uppercase tracking-wider">Product</span>
+              {productLinks.map((item, i) => (
+                <LinkItem key={`m-prod-${i}`} {...item} />
               ))}
             </div>
-            <div className="mt-5 flex flex-col gap-2">
-              <Button className="w-full" variant="outline">
-                Sign In
-              </Button>
+            <div className="flex flex-col gap-2 pt-2 border-t">
+              <span className="text-xs font-semibold text-muted-foreground uppercase tracking-wider">Company</span>
+              {companyLinks.map((item, i) => (
+                <LinkItem key={`m-comp-${i}`} {...item} />
+              ))}
+            </div>
+            <div className="flex flex-col gap-2 pt-4 border-t">
+              <Button variant="outline" className="w-full">Sign In</Button>
               <Button className="w-full">Get Started</Button>
             </div>
           </div>

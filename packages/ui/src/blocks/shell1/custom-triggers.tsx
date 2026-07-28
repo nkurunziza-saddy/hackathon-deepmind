@@ -1,7 +1,8 @@
 "use client";
-import { cn } from "@/lib/utils";
-import { useIsMobile } from "@/hooks/use-mobile";
-import { SidebarTrigger, useSidebar } from "@/components/ui/sidebar";
+
+import { cn } from "@hackathon-deepmind/ui/lib/utils";
+import { useIsMobile } from "@hackathon-deepmind/ui/hooks/use-mobile";
+import { SidebarTrigger, useSidebar } from "@hackathon-deepmind/ui/components/sidebar";
 
 type Place = "sidebar" | "navbar";
 

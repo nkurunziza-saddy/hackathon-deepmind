@@ -1,4 +1,4 @@
-import type { LinkItemType } from "@/components/sheard";
+import type { LinkItemType } from "./sheard";
 import {
   GlobeIcon,
   LayersIcon,

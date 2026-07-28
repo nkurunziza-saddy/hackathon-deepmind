@@ -1,8 +1,8 @@
 "use client";
 
-import { cn } from "@/lib/utils";
-import { LogoIcon } from "@/components/logo";
-import { Button } from "@/components/ui/button";
+import { cn } from "@hackathon-deepmind/ui/lib/utils";
+import { LogoIcon } from "@hackathon-deepmind/ui/components/logo";
+import { Button } from "@hackathon-deepmind/ui/components/button";
 import {
   Sidebar,
   SidebarContent,
@@ -14,12 +14,12 @@ import {
   SidebarMenuButton,
   SidebarMenuItem,
   SidebarRail,
-} from "@/components/ui/sidebar";
-import { AppSearch } from "@/components/app-search";
-import { navGroups } from "@/components/app-shared";
-import { CustomTrigger } from "@/components/custom-trigger";
-import { LatestChange } from "@/components/latest-change";
-import { ThemeSwitcher } from "@/components/theme-switcher";
+} from "@hackathon-deepmind/ui/components/sidebar";
+import { AppSearch } from "./app-search";
+import { navGroups } from "./app-shared";
+import { CustomTrigger } from "./custom-triggers";
+import { LatestChange } from "./latest.changes";
+import { ThemeSwitcher } from "./theme-switcher";
 import { SettingsIcon } from "lucide-react";
 
 export function AppSidebar() {
@@ -27,19 +27,18 @@ export function AppSidebar() {
     <Sidebar
       className={cn(
         "*:data-[slot=sidebar-inner]:bg-background",
-        "transition-[left,right,top,width] group-data-[collapsible=offExamples]:top-[calc(var(--app-header-height)*0.5)]",
+        "transition-[left,right,top,width]",
       )}
-      collapsible="offExamples"
+      collapsible="icon"
       variant="sidebar"
     >
       <SidebarHeader className="h-(--app-header-height,3rem) flex-row items-center justify-between">
         <Button
           variant="ghost"
           render={<a href="#link" />}
-          nativeButton={false}
         >
           <LogoIcon />
-          <span className="font-medium">Efferd</span>
+          <span className="font-medium">Ikiraro</span>
         </Button>
         <CustomTrigger place="sidebar" />
       </SidebarHeader>
@@ -59,7 +58,6 @@ export function AppSidebar() {
                     isActive={item.isActive}
                     tooltip={item.title}
                     render={<a href={item.path} />}
-                    nativeButton={false}
                   >
                     {item.icon}
                     <span>{item.title}</span>
@@ -79,7 +77,6 @@ export function AppSidebar() {
             size="icon-sm"
             variant="ghost"
             render={<a aria-label="Settings" href="#" />}
-            nativeButton={false}
           >
             <SettingsIcon />
           </Button>

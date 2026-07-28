@@ -1,97 +1,17 @@
-import type { ReactNode } from "react";
-import {
-  LayoutDashboardIcon,
-  MousePointerClickIcon,
-  FunnelIcon,
-  RepeatIcon,
-  GitBranchIcon,
-  UsersIcon,
-  ChartPieIcon,
-  UserIcon,
-  PlugIcon,
-} from "lucide-react";
+"use client";
 
-export type SidebarNavItem = {
-  title: string;
-  path?: string;
-  icon?: ReactNode;
-  isActive?: boolean;
-  subItems?: SidebarNavItem[];
-};
+import { SearchIcon } from "lucide-react";
+import { Input } from "@hackathon-deepmind/ui/components/input";
 
-export type SidebarNavGroup = {
-  label: string;
-  items: SidebarNavItem[];
-};
-
-export const navGroups: SidebarNavGroup[] = [
-  {
-    label: "Explore",
-    items: [
-      {
-        title: "Dashboard",
-        path: "#/overview",
-        icon: <LayoutDashboardIcon />,
-        isActive: true,
-      },
-      {
-        title: "Events",
-        path: "#/events",
-        icon: <MousePointerClickIcon />,
-      },
-      {
-        title: "Funnels",
-        path: "#/funnels",
-        icon: <FunnelIcon />,
-      },
-      {
-        title: "Retention",
-        path: "#/retention",
-        icon: <RepeatIcon />,
-      },
-      {
-        title: "Flows",
-        path: "#/flows",
-        icon: <GitBranchIcon />,
-      },
-    ],
-  },
-  {
-    label: "Audiences",
-    items: [
-      {
-        title: "Segments",
-        path: "#/segments",
-        icon: <UsersIcon />,
-      },
-      {
-        title: "Cohorts",
-        path: "#/cohorts",
-        icon: <ChartPieIcon />,
-      },
-      {
-        title: "Profiles",
-        path: "#/profiles",
-        icon: <UserIcon />,
-      },
-    ],
-  },
-  {
-    label: "Configure",
-    items: [
-      {
-        title: "Integrations",
-        path: "#/integrations",
-        icon: <PlugIcon />,
-      },
-    ],
-  },
-];
-
-export const navLinks: SidebarNavItem[] = [
-  ...navGroups.flatMap((group) =>
-    group.items.flatMap((item) =>
-      item.subItems?.length ? [item, ...item.subItems] : [item],
-    ),
-  ),
-];
+export function AppSearch() {
+  return (
+    <div className="relative w-full">
+      <SearchIcon className="absolute left-2.5 top-2.5 h-4 w-4 text-muted-foreground" />
+      <Input
+        type="search"
+        placeholder="Search..."
+        className="w-full bg-background pl-8 text-sm"
+      />
+    </div>
+  );
+}

@@ -3,12 +3,12 @@ import {
   BreadcrumbItem,
   BreadcrumbList,
   BreadcrumbPage,
-} from "@/components/ui/breadcrumb";
-import { Button } from "@/components/ui/button";
-import { Separator } from "@/components/ui/separator";
-import { navLinks } from "@/components/app-shared";
-import { CustomTrigger } from "@/components/custom-trigger";
-import { NavUser } from "@/components/nav-user";
+} from "@hackathon-deepmind/ui/components/breadcrumb";
+import { Button } from "@hackathon-deepmind/ui/components/button";
+import { Separator } from "@hackathon-deepmind/ui/components/separator";
+import { navLinks } from "./app-shared";
+import { CustomTrigger } from "./custom-triggers";
+import { NavUser } from "./nav-user";
 import { HelpCircleIcon, BellIcon } from "lucide-react";
 
 export function AppHeader() {

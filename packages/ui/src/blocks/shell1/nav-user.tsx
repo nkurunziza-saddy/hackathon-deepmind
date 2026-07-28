@@ -1,6 +1,6 @@
 "use client";
 
-import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
+import { Avatar, AvatarFallback, AvatarImage } from "@hackathon-deepmind/ui/components/avatar";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -9,7 +9,7 @@ import {
   DropdownMenuLabel,
   DropdownMenuSeparator,
   DropdownMenuTrigger,
-} from "@/components/ui/dropdown-menu";
+} from "@hackathon-deepmind/ui/components/dropdown-menu";
 import {
   UserIcon,
   SettingsIcon,
@@ -18,8 +18,8 @@ import {
 } from "lucide-react";
 
 const user = {
-  name: "Shaban Haider",
-  email: "shaban@efferd.com",
+  name: "Ikiraro User",
+  email: "demo@ikiraro.org",
   avatar: "https://github.com/shabanhr.png",
 };
 

@@ -10,7 +10,7 @@ import {
 
 import { cn } from "@hackathon-deepmind/ui/lib/utils"
 import { Button, buttonVariants } from "@hackathon-deepmind/ui/components/button"
-import { IconPlaceholder } from "@hackathon-deepmind/app/(create)/components/icon-placeholder"
+import { IconPlaceholder } from "@hackathon-deepmind/ui/components/icon-placeholder"
 
 function Calendar({
   className,

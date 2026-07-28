@@ -1,11 +1,11 @@
 "use client";
 
-import { cn } from "@/lib/utils";
-import { Logo } from "@/components/logo";
-import { useScroll } from "@/hooks/use-scroll";
-import { Button } from "@/components/ui/button";
-import { DesktopNav } from "@/components/desktop-nav";
-import { MobileNav } from "@/components/mobile-nav";
+import { cn } from "@hackathon-deepmind/ui/lib/utils";
+import { Logo } from "@hackathon-deepmind/ui/components/logo";
+import { useScroll } from "@hackathon-deepmind/ui/hooks/use-scroll";
+import { Button } from "@hackathon-deepmind/ui/components/button";
+import { DesktopNav } from "./desktop-nav";
+import { MobileNav } from "./mobile-nav";
 
 export function Header() {
   const scrolled = useScroll(10);

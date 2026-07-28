@@ -1,0 +1,89 @@
+src/blocks/header1/desktop-nav.tsx(8,8): error TS2307: Cannot find module '@/components/ui/navigation-menu' or its corresponding type declarations.
+src/blocks/header1/desktop-nav.tsx(13,8): error TS2307: Cannot find module '@/components/nav-links' or its corresponding type declarations.
+src/blocks/header1/desktop-nav.tsx(14,26): error TS2307: Cannot find module '@/components/sheard' or its corresponding type declarations.
+src/blocks/header1/desktop-nav.tsx(26,34): error TS7006: Parameter 'item' implicitly has an 'any' type.
+src/blocks/header1/desktop-nav.tsx(26,40): error TS7006: Parameter 'i' implicitly has an 'any' type.
+src/blocks/header1/desktop-nav.tsx(53,36): error TS7006: Parameter 'item' implicitly has an 'any' type.
+src/blocks/header1/desktop-nav.tsx(53,42): error TS7006: Parameter 'i' implicitly has an 'any' type.
+src/blocks/header1/desktop-nav.tsx(62,37): error TS7006: Parameter 'item' implicitly has an 'any' type.
+src/blocks/header1/desktop-nav.tsx(62,43): error TS7006: Parameter 'i' implicitly has an 'any' type.
+src/blocks/header1/header.tsx(3,20): error TS2307: Cannot find module '@/lib/utils' or its corresponding type declarations.
+src/blocks/header1/header.tsx(4,22): error TS2307: Cannot find module '@/components/logo' or its corresponding type declarations.
+src/blocks/header1/header.tsx(5,27): error TS2307: Cannot find module '@/hooks/use-scroll' or its corresponding type declarations.
+src/blocks/header1/header.tsx(6,24): error TS2307: Cannot find module '@/components/ui/button' or its corresponding type declarations.
+src/blocks/header1/header.tsx(7,28): error TS2307: Cannot find module '@/components/desktop-nav' or its corresponding type declarations.
+src/blocks/header1/header.tsx(8,27): error TS2307: Cannot find module '@/components/mobile-nav' or its corresponding type declarations.
+src/blocks/header1/mobile-nav.tsx(1,20): error TS2307: Cannot find module '@/lib/utils' or its corresponding type declarations.
+src/blocks/header1/mobile-nav.tsx(3,24): error TS2307: Cannot find module '@/components/ui/button' or its corresponding type declarations.
+src/blocks/header1/mobile-nav.tsx(4,40): error TS2307: Cannot find module '@/components/portal' or its corresponding type declarations.
+src/blocks/header1/mobile-nav.tsx(9,8): error TS2307: Cannot find module '@/components/nav-links' or its corresponding type declarations.
+src/blocks/header1/mobile-nav.tsx(10,26): error TS2307: Cannot find module '@/components/sheard' or its corresponding type declarations.
+src/blocks/header1/mobile-nav.tsx(56,34): error TS7006: Parameter 'link' implicitly has an 'any' type.
+src/blocks/header1/mobile-nav.tsx(64,34): error TS7006: Parameter 'link' implicitly has an 'any' type.
+src/blocks/header1/mobile-nav.tsx(71,35): error TS7006: Parameter 'link' implicitly has an 'any' type.
+src/blocks/header1/nav-links.tsx(1,35): error TS2307: Cannot find module '@/components/sheard' or its corresponding type declarations.
+src/blocks/header1/sheard.tsx(1,20): error TS2307: Cannot find module '@/lib/utils' or its corresponding type declarations.
+src/blocks/header2/header.tsx(2,20): error TS2307: Cannot find module '@/lib/utils' or its corresponding type declarations.
+src/blocks/header2/header.tsx(3,22): error TS2307: Cannot find module '@/components/logo' or its corresponding type declarations.
+src/blocks/header2/header.tsx(4,27): error TS2307: Cannot find module '@/hooks/use-scroll' or its corresponding type declarations.
+src/blocks/header2/header.tsx(5,24): error TS2307: Cannot find module '@/components/ui/button' or its corresponding type declarations.
+src/blocks/header2/header.tsx(6,27): error TS2307: Cannot find module '@/components/1/mobile-nav' or its corresponding type declarations.
+src/blocks/header2/mobile-nav.tsx(1,20): error TS2307: Cannot find module '@/lib/utils' or its corresponding type declarations.
+src/blocks/header2/mobile-nav.tsx(3,24): error TS2307: Cannot find module '@/components/ui/button' or its corresponding type declarations.
+src/blocks/header2/mobile-nav.tsx(4,40): error TS2307: Cannot find module '@/components/portal' or its corresponding type declarations.
+src/blocks/header2/mobile-nav.tsx(5,26): error TS2307: Cannot find module '@/components/header' or its corresponding type declarations.
+src/blocks/header2/mobile-nav.tsx(39,30): error TS7006: Parameter 'link' implicitly has an 'any' type.
+src/blocks/shell1/app-header.tsx(6,8): error TS2307: Cannot find module '@/components/ui/breadcrumb' or its corresponding type declarations.
+src/blocks/shell1/app-header.tsx(7,24): error TS2307: Cannot find module '@/components/ui/button' or its corresponding type declarations.
+src/blocks/shell1/app-header.tsx(8,27): error TS2307: Cannot find module '@/components/ui/separator' or its corresponding type declarations.
+src/blocks/shell1/app-header.tsx(9,26): error TS2307: Cannot find module '@/components/app-shared' or its corresponding type declarations.
+src/blocks/shell1/app-header.tsx(10,31): error TS2307: Cannot find module '@/components/custom-trigger' or its corresponding type declarations.
+src/blocks/shell1/app-header.tsx(11,25): error TS2307: Cannot find module '@/components/nav-user' or its corresponding type declarations.
+src/blocks/shell1/app-header.tsx(15,37): error TS7006: Parameter 'item' implicitly has an 'any' type.
+src/blocks/shell1/app-shell.tsx(1,20): error TS2307: Cannot find module '@/lib/utils' or its corresponding type declarations.
+src/blocks/shell1/app-shell.tsx(2,47): error TS2307: Cannot find module '@/components/ui/sidebar' or its corresponding type declarations.
+src/blocks/shell1/app-shell.tsx(3,27): error TS2307: Cannot find module '@/components/app-header' or its corresponding type declarations.
+src/blocks/shell1/app-shell.tsx(4,28): error TS2307: Cannot find module '@/components/app-sidebar' or its corresponding type declarations.
+src/blocks/shell1/app-sidebar.tsx(3,20): error TS2307: Cannot find module '@/lib/utils' or its corresponding type declarations.
+src/blocks/shell1/app-sidebar.tsx(4,26): error TS2307: Cannot find module '@/components/logo' or its corresponding type declarations.
+src/blocks/shell1/app-sidebar.tsx(5,24): error TS2307: Cannot find module '@/components/ui/button' or its corresponding type declarations.
+src/blocks/shell1/app-sidebar.tsx(17,8): error TS2307: Cannot find module '@/components/ui/sidebar' or its corresponding type declarations.
+src/blocks/shell1/app-sidebar.tsx(18,27): error TS2307: Cannot find module '@/components/app-search' or its corresponding type declarations.
+src/blocks/shell1/app-sidebar.tsx(19,27): error TS2307: Cannot find module '@/components/app-shared' or its corresponding type declarations.
+src/blocks/shell1/app-sidebar.tsx(20,31): error TS2307: Cannot find module '@/components/custom-trigger' or its corresponding type declarations.
+src/blocks/shell1/app-sidebar.tsx(21,30): error TS2307: Cannot find module '@/components/latest-change' or its corresponding type declarations.
+src/blocks/shell1/app-sidebar.tsx(22,31): error TS2307: Cannot find module '@/components/theme-switcher' or its corresponding type declarations.
+src/blocks/shell1/app-sidebar.tsx(50,25): error TS7006: Parameter 'group' implicitly has an 'any' type.
+src/blocks/shell1/app-sidebar.tsx(56,33): error TS7006: Parameter 'item' implicitly has an 'any' type.
+src/blocks/shell1/custom-triggers.tsx(2,20): error TS2307: Cannot find module '@/lib/utils' or its corresponding type declarations.
+src/blocks/shell1/custom-triggers.tsx(3,29): error TS2307: Cannot find module '@/hooks/use-mobile' or its corresponding type declarations.
+src/blocks/shell1/custom-triggers.tsx(4,44): error TS2307: Cannot find module '@/components/ui/sidebar' or its corresponding type declarations.
+src/blocks/shell1/latest.changes.tsx(1,20): error TS2307: Cannot find module '@/lib/utils' or its corresponding type declarations.
+src/blocks/shell1/latest.changes.tsx(2,47): error TS2307: Cannot find module '@/components/ui/sidebar' or its corresponding type declarations.
+src/blocks/shell1/latest.changes.tsx(3,27): error TS2307: Cannot find module '@/components/app-header' or its corresponding type declarations.
+src/blocks/shell1/latest.changes.tsx(4,28): error TS2307: Cannot find module '@/components/app-sidebar' or its corresponding type declarations.
+src/blocks/shell1/nav-user.tsx(3,53): error TS2307: Cannot find module '@/components/ui/avatar' or its corresponding type declarations.
+src/blocks/shell1/nav-user.tsx(12,8): error TS2307: Cannot find module '@/components/ui/dropdown-menu' or its corresponding type declarations.
+src/blocks/shell1/theme-switcher.tsx(5,24): error TS2307: Cannot find module '@/components/ui/button' or its corresponding type declarations.
+src/components/accordion.tsx(4,33): error TS2307: Cannot find module '@hackathon-deepmind/app/(create)/components/icon-placeholder' or its corresponding type declarations.
+src/components/breadcrumb.tsx(6,33): error TS2307: Cannot find module '@hackathon-deepmind/app/(create)/components/icon-placeholder' or its corresponding type declarations.
+src/components/calendar.tsx(13,33): error TS2307: Cannot find module '@hackathon-deepmind/app/(create)/components/icon-placeholder' or its corresponding type declarations.
+src/components/carousel.tsx(10,33): error TS2307: Cannot find module '@hackathon-deepmind/app/(create)/components/icon-placeholder' or its corresponding type declarations.
+src/components/checkbox.tsx(6,33): error TS2307: Cannot find module '@hackathon-deepmind/app/(create)/components/icon-placeholder' or its corresponding type declarations.
+src/components/combobox.tsx(14,33): error TS2307: Cannot find module '@hackathon-deepmind/app/(create)/components/icon-placeholder' or its corresponding type declarations.
+src/components/command.tsx(18,33): error TS2307: Cannot find module '@hackathon-deepmind/app/(create)/components/icon-placeholder' or its corresponding type declarations.
+src/components/context-menu.tsx(7,33): error TS2307: Cannot find module '@hackathon-deepmind/app/(create)/components/icon-placeholder' or its corresponding type declarations.
+src/components/dialog.tsx(8,33): error TS2307: Cannot find module '@hackathon-deepmind/app/(create)/components/icon-placeholder' or its corresponding type declarations.
+src/components/dropdown-menu.tsx(7,33): error TS2307: Cannot find module '@hackathon-deepmind/app/(create)/components/icon-placeholder' or its corresponding type declarations.
+src/components/input-otp.tsx(7,33): error TS2307: Cannot find module '@hackathon-deepmind/app/(create)/components/icon-placeholder' or its corresponding type declarations.
+src/components/menubar.tsx(23,33): error TS2307: Cannot find module '@hackathon-deepmind/app/(create)/components/icon-placeholder' or its corresponding type declarations.
+src/components/message-scroller.tsx(13,33): error TS2307: Cannot find module '@hackathon-deepmind/app/(create)/components/icon-placeholder' or its corresponding type declarations.
+src/components/native-select.tsx(4,33): error TS2307: Cannot find module '@hackathon-deepmind/app/(create)/components/icon-placeholder' or its corresponding type declarations.
+src/components/navigation-menu.tsx(5,33): error TS2307: Cannot find module '@hackathon-deepmind/app/(create)/components/icon-placeholder' or its corresponding type declarations.
+src/components/pagination.tsx(5,33): error TS2307: Cannot find module '@hackathon-deepmind/app/(create)/components/icon-placeholder' or its corresponding type declarations.
+src/components/scroll-area.tsx(3,1): error TS6133: 'React' is declared but its value is never read.
+src/components/select.tsx(7,33): error TS2307: Cannot find module '@hackathon-deepmind/app/(create)/components/icon-placeholder' or its corresponding type declarations.
+src/components/sheet.tsx(8,33): error TS2307: Cannot find module '@hackathon-deepmind/app/(create)/components/icon-placeholder' or its corresponding type declarations.
+src/components/sidebar.tsx(26,33): error TS2307: Cannot find module '@hackathon-deepmind/app/(create)/components/icon-placeholder' or its corresponding type declarations.
+src/components/spinner.tsx(2,33): error TS2307: Cannot find module '@hackathon-deepmind/app/(create)/components/icon-placeholder' or its corresponding type declarations.
+src/components/toast.tsx(8,33): error TS2307: Cannot find module '@hackathon-deepmind/app/(create)/components/icon-placeholder' or its corresponding type declarations.
