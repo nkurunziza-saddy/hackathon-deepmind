@@ -1,0 +1,24 @@
+{
+  "$schema": "https://ui.shadcn.com/schema.json",
+  "style": "base-rhea",
+  "rsc": true,
+  "tsx": true,
+  "tailwind": {
+    "config": "",
+    "css": "src/styles/globals.css",
+    "baseColor": "neutral",
+    "cssVariables": true,
+    "prefix": ""
+  },
+  "iconLibrary": "heroicons",
+  "aliases": {
+    "components": "@hackathon-deepmind/ui/components",
+    "utils": "@hackathon-deepmind/ui/lib/utils",
+    "hooks": "@hackathon-deepmind/ui/hooks",
+    "lib": "@hackathon-deepmind/ui/lib",
+    "ui": "@hackathon-deepmind/ui/components"
+  },
+  "menuColor": "default",
+  "menuAccent": "subtle",
+  "registries": {}
+}
